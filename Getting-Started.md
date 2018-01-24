@@ -8,7 +8,7 @@
 
 `# composer create-project --no-dev wula/wula`
 
-**wula**(`wula@php`、乌拉)是wulaphp的炮架子，它为wulaphp提供`web`应用开发的基础目录结构:
+**wula**(`wula@php`、乌拉)是wulaphp的炮架子，它为wulaphp提供`web`应用的基础目录结构:
 
 <pre>
 wula
@@ -32,7 +32,7 @@ wula
    |--assets  # 公共资源目录，类型为wula-assset的composer包会安装到此目录
    |--modules # 模块目录, 可通过MODULE_DIR常量修改。
       |--home # home模块
-         |--classes # 模块类目录，此目录中的类文件可以按需自动加载(autoload) 
+         |--classes # 模块类目录，此目录中的类文件是按需自动加载(autoload) 
          |--controllers # 模块控制器目录
             |--IndexController.php # 默认控制器，首页请求由此控制器处理
          |--views # 视图目录
@@ -56,6 +56,7 @@ wula
 |--artisan # wula命令行工具
 </pre>
 
+每个目录、文件的详细说明请传送至[目录结构](https://github.com/ninggf/wulaphp/wiki/目录结构)。
 
 > 注：
 > 
@@ -164,3 +165,6 @@ server {
 # 安装验证
 
 安装完成后通过浏览器访问[http://your_server_name/](http://your_server_name/) 看到以下输出说明安装成功：**Hello wula !!**
+
+# 接下来
+我们[写一个模块](https://github.com/ninggf/wulaphp/wiki/第一个模块)
