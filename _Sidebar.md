@@ -7,7 +7,7 @@
     * [开启会话](https://github.com/ninggf/wulaphp/wiki/SESSION)
 * [请求处理](https://github.com/ninggf/wulaphp/wiki/请求处理)
     * [自定义分发器](https://github.com/ninggf/wulaphp/wiki/自定义分发器)
-* [插件机制](https://github.com/ninggf/wulaphp/wiki/插件机制)
+* [插件机制](https://github.com/ninggf/wulaphp/wiki/插件机制)
 * 模块与扩展
     * [模块](https://github.com/ninggf/wulaphp/wiki/模块)
     * [扩展](https://github.com/ninggf/wulaphp/wiki/扩展)
