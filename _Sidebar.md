@@ -7,13 +7,13 @@
     * [开启会话](https://github.com/ninggf/wulaphp/wiki/SESSION)
 * [请求处理](https://github.com/ninggf/wulaphp/wiki/请求处理)
     * [自定义分发器](https://github.com/ninggf/wulaphp/wiki/自定义分发器)
-* [插件机制](https://github.com/ninggf/wulaphp/wiki/插件机制)
+* [插件机制](https://github.com/ninggf/wulaphp/wiki/插件机制)
 * 模块与扩展
     * [模块](https://github.com/ninggf/wulaphp/wiki/模块)
     * [扩展](https://github.com/ninggf/wulaphp/wiki/扩展)
     * [自动绑定](https://github.com/ninggf/wulaphp/wiki/自动绑定)
-    * [模块加载器](https://github.com/ninggf/wulaphp/wiki/模块加载器)
-    * [扩展加载器](https://github.com/ninggf/wulaphp/wiki/扩展加载器)
+    * [模块加载器](https://github.com/ninggf/wulaphp/wiki/模块加载器)
+    * [扩展加载器](https://github.com/ninggf/wulaphp/wiki/扩展加载器)
 * MVC
     * [模型](https://github.com/ninggf/wulaphp/wiki/模型)
     * [控制器](https://github.com/ninggf/wulaphp/wiki/控制器)
@@ -27,15 +27,15 @@
     * [缓存配置](https://github.com/ninggf/wulaphp/wiki/缓存配置)
     * [分布式配置](https://github.com/ninggf/wulaphp/wiki/分布式配置)
     * [Redis配置](https://github.com/ninggf/wulaphp/wiki/Redis配置)
-    * [配置加载器](https://github.com/ninggf/wulaphp/wiki/配置加载器)
+    * [配置加载器](https://github.com/ninggf/wulaphp/wiki/配置加载器)
 * 高级主题
     * [第三方非Composer库](https://github.com/ninggf/wulaphp/wiki/第三方非Composer库)
     * [子模块](https://github.com/ninggf/wulaphp/wiki/子模块)
     * [控制器特性](https://github.com/ninggf/wulaphp/wiki/控制器特性)
     * [表单](https://github.com/ninggf/wulaphp/wiki/表单)
     * [表单验证](https://github.com/ninggf/wulaphp/wiki/表单验证)
-    * [授权认证](https://github.com/ninggf/wulaphp/wiki/RBAC)
-    * [文件上传](https://github.com/ninggf/wulaphp/wiki/文件上传)
+    * [授权认证](https://github.com/ninggf/wulaphp/wiki/RBAC)
+    * [文件上传](https://github.com/ninggf/wulaphp/wiki/文件上传)
     * [IO](https://github.com/ninggf/wulaphp/wiki/IO)
 
 #### 联系我们
