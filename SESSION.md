@@ -158,7 +158,9 @@ public function logout() {
     * sess_get 取值
 2. `{'helloworld/user/login'|app}` `app`是wulaphp提供的Smarty模板修饰器(modifier)
     * 模板中的模块控制器的URL都应使用app修饰器，因为模块的目录名是可变的
-3. `rqst` 读取POST和GET数据,同时还有`irqst`,`frqst`等更多请参考[IO](https://github.com/ninggf/wulaphp/wiki/IO)与[表单](https://github.com/ninggf/wulaphp/wiki/表单).
+3. `rqst` 读取POST和GET数据,同时还有`irqst`,`frqst`等更多请参考
+[IO](https://github.com/ninggf/wulaphp/wiki/IO)与
+[表单](https://github.com/ninggf/wulaphp/wiki/表单).
 4. 当我们以POST方法请求`helloworld/user/login`时loginPost方法的优先级大于login方法.
 
 ## 接下来
