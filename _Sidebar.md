@@ -6,6 +6,7 @@
     * [连接数据库](https://github.com/ninggf/wulaphp/wiki/连接数据库)
     * [开启会话](https://github.com/ninggf/wulaphp/wiki/SESSION)
 * [插件机制](https://github.com/ninggf/wulaphp/wiki/插件机制)
+    * [系统勾子](https://github.com/ninggf/wulaphp/wiki/勾子列表)
 * [请求处理](https://github.com/ninggf/wulaphp/wiki/请求处理)
     * [自定义分发器](https://github.com/ninggf/wulaphp/wiki/自定义分发器)
 * 模块与扩展
