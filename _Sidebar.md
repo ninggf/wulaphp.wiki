@@ -28,6 +28,7 @@
     * [分布式配置](https://github.com/ninggf/wulaphp/wiki/分布式配置)
     * [Redis配置](https://github.com/ninggf/wulaphp/wiki/Redis配置)
     * [配置加载器](https://github.com/ninggf/wulaphp/wiki/配置加载器)
+* [主题模板](https://github.com/ninggf/wulaphp/wiki/主题)
 * 高级主题
     * [第三方非Composer库](https://github.com/ninggf/wulaphp/wiki/第三方非Composer库)
     * [子模块](https://github.com/ninggf/wulaphp/wiki/子模块)
