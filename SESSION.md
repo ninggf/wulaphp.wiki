@@ -164,5 +164,7 @@ public function logout() {
 4. 当我们以POST方法请求`helloworld/user/login`时loginPost方法的优先级大于login方法.
 
 ## 接下来
+1. 了解wulaphp提供的神奇的[插件机制](https://github.com/ninggf/wulaphp/wiki/插件机制).
+2. 更深入wulaphp,来看一下她是如何[处理请求](https://github.com/ninggf/wulaphp/wiki/请求处理).
 
-让我们更深入wulaphp,来看一下她是如何[处理请求](https://github.com/ninggf/wulaphp/wiki/请求处理)的.
+> 强烈建议先了解[插件机制](https://github.com/ninggf/wulaphp/wiki/插件机制).
