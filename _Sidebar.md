@@ -21,6 +21,7 @@
     * [视图](https://github.com/ninggf/wulaphp/wiki/视图)
 * [数据库访问](https://github.com/ninggf/wulaphp/wiki/数据库)
     * [简单访问](https://github.com/ninggf/wulaphp/wiki/简单访问)
+    * [模型](https://github.com/ninggf/wulaphp/wiki/模型)
     * [事务](https://github.com/ninggf/wulaphp/wiki/事务)
     * [ORM](https://github.com/ninggf/wulaphp/wiki/ORM)
 * [应用配置](https://github.com/ninggf/wulaphp/wiki/配置)
