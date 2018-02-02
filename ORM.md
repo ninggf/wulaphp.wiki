@@ -49,7 +49,7 @@ CREATE TABLE `account` (
 ) ENGINE=InnoDB DEFAULT CHARACTER SET=UTF8 COMMENT '用户账户';
 ```
 
-本方案中`user`与`account`表通过字段`user_id`进行关联。上代码:
+本方案中`user`与`account`表通过字段`user_id`进行关联。
 
 ### 用户模型中的账户
 在`wwwroot`目录创建文件`orm.php`并添加`UserTable`:
@@ -127,7 +127,7 @@ protected final function belongsTo($tableCls, $value_key = '', $foreign_key = ''
 insert into account(user_id,amount) values (1,1000),(2,2000);
 ```
 
-在`orm.php`中添加代码:
+在`orm.php`中添加演示代码:
 ```php
 $userTable = new UserTable();
 $user      = $userTable->get(1);
@@ -144,7 +144,7 @@ echo "username:", $username, ", \n";
 
 命令行运行`php orm.php`或浏览器访问`orm.php`，结果如你所见。
 
-在循环中使用(可以把之前的演示代码注释掉):
+在循环中使用演示代码(可以把之前的演示代码注释掉):
 ```php
 $userTable = new UserTable();
 $users     = $userTable->find(['id @' => [1, 2]]);
@@ -156,7 +156,7 @@ foreach ($users as $user) {
 > **注意**`$user`是Query实例，为了使用ORM机制不能将其转换为结果数组。
 
 ## 一对多关系
-或者多对一关系。通过View类的`hasMany`和`belongsTo`方法定义。
+也可以叫『多对一关系』。通过View类的`hasMany`和`belongsTo`方法定义。
 
 **关系描述:**
 
