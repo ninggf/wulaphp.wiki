@@ -40,6 +40,8 @@
     * [授权认证](https://github.com/ninggf/wulaphp/wiki/RBAC)
     * [文件上传](https://github.com/ninggf/wulaphp/wiki/文件上传)
     * [IO](https://github.com/ninggf/wulaphp/wiki/IO)
+* 有用的类
+    * [App](https://github.com/ninggf/wulaphp/wiki/App)
 
 #### 联系我们
 * 微信: windywany
