@@ -36,7 +36,7 @@
     * [子模块](https://github.com/ninggf/wulaphp/wiki/子模块)
     * [控制器特性](https://github.com/ninggf/wulaphp/wiki/控制器特性)
     * [表单](https://github.com/ninggf/wulaphp/wiki/表单)
-    * [表单验证](https://github.com/ninggf/wulaphp/wiki/表单验证)
+    * [数据验证](https://github.com/ninggf/wulaphp/wiki/数据验证)
     * [授权认证](https://github.com/ninggf/wulaphp/wiki/RBAC)
     * [文件上传](https://github.com/ninggf/wulaphp/wiki/文件上传)
     * [IO](https://github.com/ninggf/wulaphp/wiki/IO)
