@@ -206,7 +206,8 @@ class AclController extends AuthedController {
     * RbacSupport检查后发现VipxPassport实例未登录调用`AuthedController::needLogin)
 2. `AuthedController::needLogin`将用户跳转到`auth/login`时:
     * `LoginController::index`方法通过`whoami('vip')`获取VipxPassport实例。
-        * 内部也是使用勾子`passport\newVipPassport`
+        * 内部也是使用勾子`passport\newVipPassport`。
+        * `whoami`可以在任何地方获取指定类型的通行证实例。
     * 此处出于演示目的直接调用`Passport::login`方法。
     * `Passport::login`将数据传给`VipxPassport::doAuth`进行登录验证。
     * 登录完成后`LoginController::index`方法将用户跳转到`auth/acl`
