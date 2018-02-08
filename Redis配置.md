@@ -33,7 +33,7 @@ return $config;
 return ['host'=>'localhost','port'=>6379,'db'=>0,'auth'=>'','timeout'=>5];
 ```
 
-> `addRedisServer`参数说明如下:
+> `addRedisServer`参数/配置数组说明如下:
 > 1. host - 服务器IP/域名
 > 2. port - 端口(默认6379)
 > 3. database - 缓存在哪个库(默认0)
