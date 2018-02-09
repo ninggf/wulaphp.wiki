@@ -35,6 +35,7 @@
 * [I18N](https://github.com/ninggf/wulaphp/wiki/I18N)
 * [命令行工具](https://github.com/ninggf/wulaphp/wiki/命令行工具)
     * [定时任务](https://github.com/ninggf/wulaphp/wiki/定时任务)
+    * [后台任务](https://github.com/ninggf/wulaphp/wiki/后台任务)
 * 高级主题
     * [第三方非Composer库](https://github.com/ninggf/wulaphp/wiki/第三方非Composer库)
     * [子模块](https://github.com/ninggf/wulaphp/wiki/子模块)
